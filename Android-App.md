@@ -131,9 +131,10 @@ The key cannot easily be retrieved, as it is hidden inside a Shared Object (.so 
 
 ### Intention
 
-It is a best practice to encrypt the SQLite database, but the problem is where to store the key. This shows that there is no way to hide a key locally against an attacker. If the key is stored locally it can be recovered. It would be secure to 
- ask for a password when the app starts that is used to generate the key (likely to be prone to brute force attacks if the password is weak)
- store the key on the server (then the app can only be used if the app is online)
+It is a best practice to encrypt the SQLite database, but the problem is where to store the key. This shows that there is no way to hide a key locally against an attacker. If the key is stored locally it can be recovered, even though resilience countermeasures can be in place to slow down the attacker. 
+To mitigate saving the key locally, the following two approaches can be considered: 
+* ask for a password when the app starts that is used to generate the key (likely to be prone to brute force attacks if the password is weak), or
+* store the key on the server, then the app can only be used if the app is online.
 
 
 ## OMTG_DATAST_002_Logging
