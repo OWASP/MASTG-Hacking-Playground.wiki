@@ -106,7 +106,8 @@ To show that no sensitive information should be stored in a SQLite database as i
 
 This activity is showing how to create an encrypted SQLite database by using SQLCipher. As a bad practice user credentials are stored in an encrypted database, but the key is stored locally in the App.
 
-```root@hermes:/data/app/sg.vp.owasp_mobile.myfirstbrokenapp-2/lib/arm # ls -la
+```bash
+root@hermes:/data/app/sg.vp.owasp_mobile.myfirstbrokenapp-2/lib/arm # ls -la
 -rwxr-xr-x system   system     186220 1979-12-31 14:36 libdatabase_sqlcipher.so
 -rwxr-xr-x system   system      13768 1979-12-31 14:36 libnative.so
 -rwxr-xr-x system   system    2277928 1979-12-31 14:36 libsqlcipher_android.so
@@ -121,7 +122,8 @@ abort
 libstdc++.so
 libm.so
 libdl.so
-S3cr3tString!!!```
+S3cr3tString!!!
+```
 
 The key cannot easily be retrieved, as it is hidden inside a Shared Object (.so file). Only when looking into the .so file the password can be retrieved (S3cr3tString!!!).
 
