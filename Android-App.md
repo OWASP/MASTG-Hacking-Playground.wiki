@@ -83,7 +83,7 @@ Show that storing data on the device itself can lead to disclosure of data. Usag
 
 ### Description 
 
-This activity is showing how to create Shared Preferences. As a bad practice user credentials are stored as key-value pair.
+This activity is showing how to create Shared Preferences. As a bad practice user credentials are stored as key-value pair in the file key.xml in /data/data/sg.vp.owasp_mobile.omtg_android/shared_prefs.
 
 ### Intention
 
