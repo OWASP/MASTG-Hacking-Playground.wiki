@@ -147,7 +147,7 @@ This activity is showing a login prompt. Once Login is clicked logs have been cr
 
 Show that logging sensitive data is leading to information disclosure. Even if debugging is disabled in the AndroidManifest, the app can be repackaged and debugging can be enabled. Therefore all logging and debugging code should be deleted before creating a production release. 
 
-## OMTG_DATAST_005_3rd_Party
+## OMTG_DATAST_004_3rd_Party
 
 ### Description 
 
@@ -158,8 +158,18 @@ This activity is offering a button to crash the App. If an interception proxy li
 To show that 3rd party libraries are sending data to their services and that there is a need to have a look at either the code of the library or at least at the HTTP requests to investigate if sensitive information is sent (either on purpose or by accident).  
 
 
+## OMTG_DATAST_005_Keyboard_Cache
 
-## OMTG_DATAST_007_Memory
+### Description 
+
+This activity is offering a text field to key in data and implements a best practice to deactivate the keyboard cache that would suggest possible inputs. 
+
+### Intention
+
+To show that input/text fields that ask for sensitive data should have deactivated the keyboard cache to not disclose information. 
+
+
+## OMTG_DATAST_011_Memory
 
 ### Description 
 
@@ -168,6 +178,7 @@ This activity is showing how a string is decrypted but the value can only be rea
 ### Intention
 
 To show that a memory dump can leak sensitive information like decrypted information or keys. 
+
 
 ## OMTG_CODING_005_WebView_Remote
 
