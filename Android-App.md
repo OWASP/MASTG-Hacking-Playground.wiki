@@ -89,7 +89,18 @@ This activity is showing how to create Shared Preferences. As a bad practice use
 
 To show that no sensitive information should be stored in Shared Preferences as it is stored by default in clear text. 
 
-## OMTG_DATAST_004_SQLite_Encrypted
+## OMTG_DATAST_001_SQLite_Not_Encrypted
+
+### Description 
+
+This activity is showing how to create a SQLite database. As a bad practice user credentials are stored in the database. 
+
+### Intention
+
+To show that no sensitive information should be stored in a SQLite database as it is stored by default in clear text. 
+
+
+## OMTG_DATAST_001_SQLite_Encrypted
 
 ### Description 
 
@@ -121,18 +132,6 @@ The key cannot easily be retrieved, as it is hidden inside a Shared Object (.so 
 It is a best practice to encrypt the SQLite database, but the problem is where to store the key. This shows that there is no way to hide a key locally against an attacker. If the key is stored locally it can be recovered. It would be secure to 
  ask for a password when the app starts that is used to generate the key (likely to be prone to brute force attacks if the password is weak)
  store the key on the server (then the app can only be used if the app is online)
-
- 
-## OMTG_DATAST_004_SQLite_Not_Encrypted
-
-### Description 
-
-This activity is showing how to create a SQLite database. As a bad practice user credentials are stored in the database. 
-
-### Intention
-
-To show that no sensitive information should be stored in a SQLite database as it is stored by default in clear text. 
-
 
 
 ## OMTG_DATAST_002_Logging
