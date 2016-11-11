@@ -57,7 +57,7 @@ Show a best practice on how to create a key pair by using KeyStore and how to en
 
 
 
-## OMTG_DATAST_004_InternalStorage
+## OMTG_DATAST_001_InternalStorage
 
 ### Description 
 
@@ -79,7 +79,7 @@ This activity is showing how to store data to the external storage. A file calle
 Show that storing data on the device itself can lead to disclosure of data. Usage of external storage should not be used for storing information for the app as external storage can be accessed by all Apps and can also be removed which might lead to errors in the app. 
 
 
-## OMTG_DATAST_004_SharedPreferences
+## OMTG_DATAST_001_SharedPreferences
 
 ### Description 
 
