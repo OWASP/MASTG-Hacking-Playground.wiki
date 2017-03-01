@@ -335,3 +335,14 @@ The Jar file can be downloaded here: https://github.com/sushi2k/libCodeInjection
 ### Intention
 
 To show that loading of external JAR files dynamically is possible in Android. This should only be used very carefully and is not considered a best practice.
+
+
+## OMTG_NETW_001_Secure_Channel
+
+### Description
+
+This activity loads a web-page once using `http` and once using `https`.
+
+### Intention
+
+To show that using insecure channel (`http`) where secure channel (`https`) is available can be dangerous and all the traffic can be monitored and can even be modified using attacks like MiTM.
