@@ -2,7 +2,7 @@
 
 * In res/layout/ there is a new file created called content_<ClassName>.xml. In this file the layout and elements can be specified (textarea, input etc.).  
 
-* Put an new method into MyActivity.java:
+* Put a new method into MyActivity.java:
 
 ```java
     public void OMTG_DATAST_00X_ClassName(View view) {
