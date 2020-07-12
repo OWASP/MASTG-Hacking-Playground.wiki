@@ -147,16 +147,6 @@ This activity is showing a login prompt. Once Login is clicked logs have been cr
 
 Show that logging sensitive data is leading to information disclosure. Even if debugging is disabled in the AndroidManifest, the app can be repackaged and debugging can be enabled. Therefore all logging and debugging code should be deleted before creating a production release. 
 
-## OMTG_DATAST_004_3rd_Party
-
-### Description 
-
-This activity is offering a button to crash the App. If an interception proxy like Burp is used, it can be seen that requests are being sent to https://sushi2k.cloudant.com/acra/_design/acra-storage/_update/report. The open source library ACRA (Application Crash Reports for Android) is used that helps the App to send crash reports to a defined backend (cloudant in this case). The initialisation of ACRA is done by creating a new class called MyApplication. 
-
-### Intention
-
-To show that 3rd party libraries are sending data to their services and that there is a need to have a look at either the code of the library or at least at the HTTP requests to investigate if sensitive information is sent (either on purpose or by accident).  
-
 
 ## OMTG_DATAST_005_Keyboard_Cache
 
